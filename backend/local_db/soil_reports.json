@@ -1,0 +1,28 @@
+[
+  {
+    "userId": "1783247466044munqc",
+    "n": 65,
+    "p": 40,
+    "k": 160,
+    "ph": 6.8,
+    "organicCarbon": 0.9,
+    "crop": "Tomato",
+    "suitableCrops": [
+      "Tomato",
+      "Potato",
+      "Soybean",
+      "Maize"
+    ],
+    "recommendedFertilizer": "NPK Complex (19:19:19)",
+    "quantity": "50 kg DAP + 30 kg Urea per acre",
+    "organicAlternatives": "Vermicompost (2 tons) + Neem cake (150 kg)",
+    "expectedYield": "Optimal (100% standard yield)",
+    "soilImprovementTips": [
+      "Sow cover crops during off-season.",
+      "Perform annual soil tests."
+    ],
+    "healthScore": 100,
+    "_id": "1783247466240lfqw1",
+    "createdAt": "2026-07-05T10:31:06.240Z"
+  }
+]

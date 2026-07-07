@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "scheme_1",
+    "title": "PM Kisan Samman Nidhi",
+    "description": "Income support of ₹6,000 per year in three equal installments to all landholding farmer families.",
+    "eligibility": "All small and marginal farmers having cultivable landholding in their names.",
+    "link": "https://pmkisan.gov.in/",
+    "createdAt": "2026-07-05T10:07:06.041Z"
+  },
+  {
+    "_id": "scheme_2",
+    "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "description": "Crop insurance scheme offering financial support to farmers suffering crop loss/damage arising out of natural calamities.",
+    "eligibility": "All farmers growing notified crops in notified areas, including sharecroppers and tenant farmers.",
+    "link": "https://pmfby.gov.in/",
+    "createdAt": "2026-07-05T10:07:06.042Z"
+  },
+  {
+    "_id": "scheme_3",
+    "title": "Soil Health Card Scheme",
+    "description": "Provides Soil Health Cards to all farmers carrying crop-wise recommendations of nutrients and fertilizers.",
+    "eligibility": "All farmers in India are eligible to receive a soil health card from local testing offices.",
+    "link": "https://soilhealth.dac.gov.in/",
+    "createdAt": "2026-07-05T10:07:06.042Z"
+  }
+]

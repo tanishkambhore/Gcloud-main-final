@@ -1,0 +1,29 @@
+[
+  {
+    "userId": "178324662429990mmk",
+    "imageUrl": "/uploads/file-1783247750935-341223340.png",
+    "diseaseName": "Cotton Leaf Curl Virus",
+    "confidence": 0.88,
+    "severity": "High",
+    "symptoms": [
+      "Upward/downward leaf margin curling.",
+      "Thickening of leaf veins.",
+      "Enations on leaf undersides."
+    ],
+    "causes": [
+      "Cotton Leaf Curl Virus (CLCuV) transmitted by Whitefly vector."
+    ],
+    "treatment": {
+      "organic": "Spray 5% Neem Seed Kernel Extract to control whitefly. Plant yellow sticky traps.",
+      "chemical": "Spray Diafenthiuron 50 WP or Acetamiprid 20 SP to eliminate vectors."
+    },
+    "preventiveMeasures": [
+      "Maintain weed-free crop margins.",
+      "Timely sowing to avoid peak pest season.",
+      "Grow viral-resistant cotton hybrids."
+    ],
+    "nearbyAgriOffice": "Central Institute for Cotton Research (CICR), Wardha (Ph: 07152-243229)",
+    "_id": "1783247751589obvp0",
+    "createdAt": "2026-07-05T10:35:51.589Z"
+  }
+]

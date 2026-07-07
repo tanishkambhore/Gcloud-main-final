@@ -1,0 +1,26 @@
+[
+  {
+    "userId": "178324662429990mmk",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "temp": 33,
+    "humidity": 66,
+    "windSpeed": 11,
+    "conditions": "Raining",
+    "advisory": "Can delay irrigation. High rain probability (75%) will naturally water crops.",
+    "_id": "1783246624915s673x",
+    "createdAt": "2026-07-05T10:17:04.915Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "temp": 29,
+    "humidity": 65,
+    "windSpeed": 15,
+    "conditions": "Raining",
+    "advisory": "No irrigation required. Suspend water pump operations.",
+    "_id": "1783434301150kiu1a",
+    "createdAt": "2026-07-07T14:25:01.150Z"
+  }
+]

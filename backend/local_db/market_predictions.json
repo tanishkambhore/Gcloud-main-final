@@ -1,0 +1,1118 @@
+[
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3506,
+    "bestSellingDate": "19 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 41825,
+    "confidenceScore": 0.88,
+    "transportationCost": 160,
+    "netProfit": 3346,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3223
+      },
+      {
+        "date": "Feb 26",
+        "price": 3284
+      },
+      {
+        "date": "Mar 26",
+        "price": 3684
+      },
+      {
+        "date": "Apr 26",
+        "price": 3812
+      },
+      {
+        "date": "May 26",
+        "price": 3659
+      },
+      {
+        "date": "Jun 26",
+        "price": 3410
+      },
+      {
+        "date": "Jul 26",
+        "price": 3148
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3488
+      },
+      {
+        "date": "19 Jul",
+        "price": 3506
+      },
+      {
+        "date": "26 Jul",
+        "price": 3487
+      },
+      {
+        "date": "02 Aug",
+        "price": 3412
+      }
+    ],
+    "_id": "17832466250816ka2e",
+    "createdAt": "2026-07-05T10:17:05.081Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3449,
+    "bestSellingDate": "02 Aug",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 41112,
+    "confidenceScore": 0.87,
+    "transportationCost": 160,
+    "netProfit": 3289,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3297
+      },
+      {
+        "date": "Feb 26",
+        "price": 3322
+      },
+      {
+        "date": "Mar 26",
+        "price": 3647
+      },
+      {
+        "date": "Apr 26",
+        "price": 3658
+      },
+      {
+        "date": "May 26",
+        "price": 3624
+      },
+      {
+        "date": "Jun 26",
+        "price": 3404
+      },
+      {
+        "date": "Jul 26",
+        "price": 3163
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3407
+      },
+      {
+        "date": "19 Jul",
+        "price": 3364
+      },
+      {
+        "date": "26 Jul",
+        "price": 3371
+      },
+      {
+        "date": "02 Aug",
+        "price": 3449
+      }
+    ],
+    "_id": "1783246625083n6ntt",
+    "createdAt": "2026-07-05T10:17:05.083Z"
+  },
+  {
+    "userId": "1783247466044munqc",
+    "crop": "Tomato",
+    "predictedPrice": 2260,
+    "bestSellingDate": "19 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 26875,
+    "confidenceScore": 0.92,
+    "transportationCost": 110,
+    "netProfit": 2150,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 2292
+      },
+      {
+        "date": "Feb 26",
+        "price": 2293
+      },
+      {
+        "date": "Mar 26",
+        "price": 2605
+      },
+      {
+        "date": "Apr 26",
+        "price": 2560
+      },
+      {
+        "date": "May 26",
+        "price": 2406
+      },
+      {
+        "date": "Jun 26",
+        "price": 2280
+      },
+      {
+        "date": "Jul 26",
+        "price": 2090
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 2190
+      },
+      {
+        "date": "19 Jul",
+        "price": 2260
+      },
+      {
+        "date": "26 Jul",
+        "price": 2224
+      },
+      {
+        "date": "02 Aug",
+        "price": 2201
+      }
+    ],
+    "_id": "1783247466234agoev",
+    "createdAt": "2026-07-05T10:31:06.234Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3685,
+    "bestSellingDate": "02 Aug",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 44062,
+    "confidenceScore": 0.9,
+    "transportationCost": 160,
+    "netProfit": 3525,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3101
+      },
+      {
+        "date": "Feb 26",
+        "price": 3372
+      },
+      {
+        "date": "Mar 26",
+        "price": 3713
+      },
+      {
+        "date": "Apr 26",
+        "price": 3707
+      },
+      {
+        "date": "May 26",
+        "price": 3776
+      },
+      {
+        "date": "Jun 26",
+        "price": 3484
+      },
+      {
+        "date": "Jul 26",
+        "price": 3339
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3680
+      },
+      {
+        "date": "19 Jul",
+        "price": 3664
+      },
+      {
+        "date": "26 Jul",
+        "price": 3670
+      },
+      {
+        "date": "02 Aug",
+        "price": 3685
+      }
+    ],
+    "_id": "1783247732432yli30",
+    "createdAt": "2026-07-05T10:35:32.432Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3564,
+    "bestSellingDate": "02 Aug",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42550,
+    "confidenceScore": 0.89,
+    "transportationCost": 160,
+    "netProfit": 3404,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3146
+      },
+      {
+        "date": "Feb 26",
+        "price": 3403
+      },
+      {
+        "date": "Mar 26",
+        "price": 3557
+      },
+      {
+        "date": "Apr 26",
+        "price": 3698
+      },
+      {
+        "date": "May 26",
+        "price": 3528
+      },
+      {
+        "date": "Jun 26",
+        "price": 3305
+      },
+      {
+        "date": "Jul 26",
+        "price": 3352
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3470
+      },
+      {
+        "date": "19 Jul",
+        "price": 3542
+      },
+      {
+        "date": "26 Jul",
+        "price": 3548
+      },
+      {
+        "date": "02 Aug",
+        "price": 3564
+      }
+    ],
+    "_id": "1783247732443gt7wr",
+    "createdAt": "2026-07-05T10:35:32.443Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3740,
+    "bestSellingDate": "26 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 44750,
+    "confidenceScore": 0.9,
+    "transportationCost": 160,
+    "netProfit": 3580,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3089
+      },
+      {
+        "date": "Feb 26",
+        "price": 3374
+      },
+      {
+        "date": "Mar 26",
+        "price": 3572
+      },
+      {
+        "date": "Apr 26",
+        "price": 3686
+      },
+      {
+        "date": "May 26",
+        "price": 3796
+      },
+      {
+        "date": "Jun 26",
+        "price": 3488
+      },
+      {
+        "date": "Jul 26",
+        "price": 3341
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3660
+      },
+      {
+        "date": "19 Jul",
+        "price": 3614
+      },
+      {
+        "date": "26 Jul",
+        "price": 3740
+      },
+      {
+        "date": "02 Aug",
+        "price": 3675
+      }
+    ],
+    "_id": "178324778097297ip5",
+    "createdAt": "2026-07-05T10:36:20.972Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3564,
+    "bestSellingDate": "12 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42550,
+    "confidenceScore": 0.86,
+    "transportationCost": 160,
+    "netProfit": 3404,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3077
+      },
+      {
+        "date": "Feb 26",
+        "price": 3337
+      },
+      {
+        "date": "Mar 26",
+        "price": 3444
+      },
+      {
+        "date": "Apr 26",
+        "price": 3857
+      },
+      {
+        "date": "May 26",
+        "price": 3564
+      },
+      {
+        "date": "Jun 26",
+        "price": 3345
+      },
+      {
+        "date": "Jul 26",
+        "price": 3231
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3564
+      },
+      {
+        "date": "19 Jul",
+        "price": 3513
+      },
+      {
+        "date": "26 Jul",
+        "price": 3494
+      },
+      {
+        "date": "02 Aug",
+        "price": 3482
+      }
+    ],
+    "_id": "1783247781048pd021",
+    "createdAt": "2026-07-05T10:36:21.048Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3566,
+    "bestSellingDate": "26 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42575,
+    "confidenceScore": 0.85,
+    "transportationCost": 160,
+    "netProfit": 3406,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3124
+      },
+      {
+        "date": "Feb 26",
+        "price": 3383
+      },
+      {
+        "date": "Mar 26",
+        "price": 3761
+      },
+      {
+        "date": "Apr 26",
+        "price": 3560
+      },
+      {
+        "date": "May 26",
+        "price": 3769
+      },
+      {
+        "date": "Jun 26",
+        "price": 3593
+      },
+      {
+        "date": "Jul 26",
+        "price": 3079
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3561
+      },
+      {
+        "date": "19 Jul",
+        "price": 3500
+      },
+      {
+        "date": "26 Jul",
+        "price": 3566
+      },
+      {
+        "date": "02 Aug",
+        "price": 3449
+      }
+    ],
+    "_id": "1783247794220xofbf",
+    "createdAt": "2026-07-05T10:36:34.220Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3595,
+    "bestSellingDate": "02 Aug",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42937,
+    "confidenceScore": 0.91,
+    "transportationCost": 160,
+    "netProfit": 3435,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3182
+      },
+      {
+        "date": "Feb 26",
+        "price": 3475
+      },
+      {
+        "date": "Mar 26",
+        "price": 3587
+      },
+      {
+        "date": "Apr 26",
+        "price": 3746
+      },
+      {
+        "date": "May 26",
+        "price": 3701
+      },
+      {
+        "date": "Jun 26",
+        "price": 3453
+      },
+      {
+        "date": "Jul 26",
+        "price": 3247
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3563
+      },
+      {
+        "date": "19 Jul",
+        "price": 3518
+      },
+      {
+        "date": "26 Jul",
+        "price": 3489
+      },
+      {
+        "date": "02 Aug",
+        "price": 3595
+      }
+    ],
+    "_id": "1783247814056d6ohn",
+    "createdAt": "2026-07-05T10:36:54.056Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3501,
+    "bestSellingDate": "26 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 41762,
+    "confidenceScore": 0.87,
+    "transportationCost": 160,
+    "netProfit": 3341,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3238
+      },
+      {
+        "date": "Feb 26",
+        "price": 3483
+      },
+      {
+        "date": "Mar 26",
+        "price": 3622
+      },
+      {
+        "date": "Apr 26",
+        "price": 3859
+      },
+      {
+        "date": "May 26",
+        "price": 3608
+      },
+      {
+        "date": "Jun 26",
+        "price": 3351
+      },
+      {
+        "date": "Jul 26",
+        "price": 3231
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3382
+      },
+      {
+        "date": "19 Jul",
+        "price": 3378
+      },
+      {
+        "date": "26 Jul",
+        "price": 3501
+      },
+      {
+        "date": "02 Aug",
+        "price": 3390
+      }
+    ],
+    "_id": "17832478140664svfh",
+    "createdAt": "2026-07-05T10:36:54.066Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3455,
+    "bestSellingDate": "19 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 41187,
+    "confidenceScore": 0.91,
+    "transportationCost": 160,
+    "netProfit": 3295,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3173
+      },
+      {
+        "date": "Feb 26",
+        "price": 3513
+      },
+      {
+        "date": "Mar 26",
+        "price": 3469
+      },
+      {
+        "date": "Apr 26",
+        "price": 3570
+      },
+      {
+        "date": "May 26",
+        "price": 3584
+      },
+      {
+        "date": "Jun 26",
+        "price": 3333
+      },
+      {
+        "date": "Jul 26",
+        "price": 3236
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3359
+      },
+      {
+        "date": "19 Jul",
+        "price": 3455
+      },
+      {
+        "date": "26 Jul",
+        "price": 3361
+      },
+      {
+        "date": "02 Aug",
+        "price": 3453
+      }
+    ],
+    "_id": "178324790251461slb",
+    "createdAt": "2026-07-05T10:38:22.514Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3460,
+    "bestSellingDate": "19 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 41250,
+    "confidenceScore": 0.86,
+    "transportationCost": 160,
+    "netProfit": 3300,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3115
+      },
+      {
+        "date": "Feb 26",
+        "price": 3604
+      },
+      {
+        "date": "Mar 26",
+        "price": 3751
+      },
+      {
+        "date": "Apr 26",
+        "price": 3753
+      },
+      {
+        "date": "May 26",
+        "price": 3470
+      },
+      {
+        "date": "Jun 26",
+        "price": 3599
+      },
+      {
+        "date": "Jul 26",
+        "price": 3049
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3446
+      },
+      {
+        "date": "19 Jul",
+        "price": 3460
+      },
+      {
+        "date": "26 Jul",
+        "price": 3398
+      },
+      {
+        "date": "02 Aug",
+        "price": 3379
+      }
+    ],
+    "_id": "1783247902516bafvl",
+    "createdAt": "2026-07-05T10:38:22.516Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3660,
+    "bestSellingDate": "12 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 43750,
+    "confidenceScore": 0.93,
+    "transportationCost": 160,
+    "netProfit": 3500,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3213
+      },
+      {
+        "date": "Feb 26",
+        "price": 3281
+      },
+      {
+        "date": "Mar 26",
+        "price": 3602
+      },
+      {
+        "date": "Apr 26",
+        "price": 3837
+      },
+      {
+        "date": "May 26",
+        "price": 3571
+      },
+      {
+        "date": "Jun 26",
+        "price": 3565
+      },
+      {
+        "date": "Jul 26",
+        "price": 3346
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3660
+      },
+      {
+        "date": "19 Jul",
+        "price": 3583
+      },
+      {
+        "date": "26 Jul",
+        "price": 3655
+      },
+      {
+        "date": "02 Aug",
+        "price": 3595
+      }
+    ],
+    "_id": "1783247927234747jf",
+    "createdAt": "2026-07-05T10:38:47.234Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3547,
+    "bestSellingDate": "19 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42337,
+    "confidenceScore": 0.88,
+    "transportationCost": 160,
+    "netProfit": 3387,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3307
+      },
+      {
+        "date": "Feb 26",
+        "price": 3487
+      },
+      {
+        "date": "Mar 26",
+        "price": 3549
+      },
+      {
+        "date": "Apr 26",
+        "price": 3657
+      },
+      {
+        "date": "May 26",
+        "price": 3701
+      },
+      {
+        "date": "Jun 26",
+        "price": 3570
+      },
+      {
+        "date": "Jul 26",
+        "price": 3185
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3490
+      },
+      {
+        "date": "19 Jul",
+        "price": 3547
+      },
+      {
+        "date": "26 Jul",
+        "price": 3514
+      },
+      {
+        "date": "02 Aug",
+        "price": 3457
+      }
+    ],
+    "_id": "17832479272359pe8i",
+    "createdAt": "2026-07-05T10:38:47.235Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3555,
+    "bestSellingDate": "19 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42437,
+    "confidenceScore": 0.9,
+    "transportationCost": 160,
+    "netProfit": 3395,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3067
+      },
+      {
+        "date": "Feb 26",
+        "price": 3437
+      },
+      {
+        "date": "Mar 26",
+        "price": 3555
+      },
+      {
+        "date": "Apr 26",
+        "price": 3664
+      },
+      {
+        "date": "May 26",
+        "price": 3523
+      },
+      {
+        "date": "Jun 26",
+        "price": 3464
+      },
+      {
+        "date": "Jul 26",
+        "price": 3239
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3434
+      },
+      {
+        "date": "19 Jul",
+        "price": 3555
+      },
+      {
+        "date": "26 Jul",
+        "price": 3472
+      },
+      {
+        "date": "02 Aug",
+        "price": 3492
+      }
+    ],
+    "_id": "1783248017057vow8a",
+    "createdAt": "2026-07-05T10:40:17.057Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3555,
+    "bestSellingDate": "12 Jul",
+    "bestMarket": "State APMC Head Market",
+    "expectedProfit": 42437,
+    "confidenceScore": 0.89,
+    "transportationCost": 160,
+    "netProfit": 3395,
+    "recommendation": "Wait",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3164
+      },
+      {
+        "date": "Feb 26",
+        "price": 3404
+      },
+      {
+        "date": "Mar 26",
+        "price": 3794
+      },
+      {
+        "date": "Apr 26",
+        "price": 3783
+      },
+      {
+        "date": "May 26",
+        "price": 3658
+      },
+      {
+        "date": "Jun 26",
+        "price": 3515
+      },
+      {
+        "date": "Jul 26",
+        "price": 3128
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "12 Jul",
+        "price": 3555
+      },
+      {
+        "date": "19 Jul",
+        "price": 3538
+      },
+      {
+        "date": "26 Jul",
+        "price": 3514
+      },
+      {
+        "date": "02 Aug",
+        "price": 3521
+      }
+    ],
+    "_id": "1783248017059xqej6",
+    "createdAt": "2026-07-05T10:40:17.059Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3423,
+    "bestSellingDate": "04 Aug",
+    "bestMarket": "Pune Mandi (APMC)",
+    "expectedProfit": 38125,
+    "confidenceScore": 0.84,
+    "transportationCost": 150,
+    "netProfit": 3050,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3305
+      },
+      {
+        "date": "Feb 26",
+        "price": 3454
+      },
+      {
+        "date": "Mar 26",
+        "price": 3509
+      },
+      {
+        "date": "Apr 26",
+        "price": 3657
+      },
+      {
+        "date": "May 26",
+        "price": 3451
+      },
+      {
+        "date": "Jun 26",
+        "price": 3338
+      },
+      {
+        "date": "Jul 26",
+        "price": 3342
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "14 Jul",
+        "price": 3207
+      },
+      {
+        "date": "21 Jul",
+        "price": 3297
+      },
+      {
+        "date": "28 Jul",
+        "price": 3347
+      },
+      {
+        "date": "04 Aug",
+        "price": 3423
+      }
+    ],
+    "_id": "1783434301206fl22u",
+    "createdAt": "2026-07-07T14:25:01.206Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "crop": "Sugarcane",
+    "predictedPrice": 3537,
+    "bestSellingDate": "04 Aug",
+    "bestMarket": "Pune Mandi (APMC)",
+    "expectedProfit": 38125,
+    "confidenceScore": 0.87,
+    "transportationCost": 150,
+    "netProfit": 3050,
+    "recommendation": "Sell Next Week",
+    "historicalPrices": [
+      {
+        "date": "Jan 26",
+        "price": 3138
+      },
+      {
+        "date": "Feb 26",
+        "price": 3355
+      },
+      {
+        "date": "Mar 26",
+        "price": 3795
+      },
+      {
+        "date": "Apr 26",
+        "price": 3561
+      },
+      {
+        "date": "May 26",
+        "price": 3707
+      },
+      {
+        "date": "Jun 26",
+        "price": 3393
+      },
+      {
+        "date": "Jul 26",
+        "price": 3262
+      }
+    ],
+    "futureForecast": [
+      {
+        "date": "14 Jul",
+        "price": 3311
+      },
+      {
+        "date": "21 Jul",
+        "price": 3402
+      },
+      {
+        "date": "28 Jul",
+        "price": 3463
+      },
+      {
+        "date": "04 Aug",
+        "price": 3537
+      }
+    ],
+    "_id": "1783434301207xu0e6",
+    "createdAt": "2026-07-07T14:25:01.207Z"
+  }
+]

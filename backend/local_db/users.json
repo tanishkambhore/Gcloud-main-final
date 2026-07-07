@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Ramesh Patel",
+    "mobile": "9876543210",
+    "email": "farmer@demo.com",
+    "password": "$2b$10$UvvK1W9D41PRMxbb6CrTQOM0aDagg0PST/UVvp8NEWQRO6MmUuToa",
+    "state": "Maharashtra",
+    "district": "Aurangabad",
+    "village": "sillod",
+    "preferredLanguage": "mr",
+    "farmSize": 5,
+    "primaryCrop": "Sugarcane",
+    "role": "farmer",
+    "_id": "178324662429990mmk",
+    "createdAt": "2026-07-05T10:17:04.299Z",
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE3ODMyNDY2MjQyOTk5MG1tayIsImlhdCI6MTc4MzQzNDMwMSwiZXhwIjoxNzg0MDM5MTAxfQ.OWphR6qaW9drO71S0eo-JQ0-gTqlnHM1l72OUSqKXgM"
+  },
+  {
+    "name": "Ramesh Patel Test",
+    "mobile": "9999977891",
+    "email": "ramesh_8301@test.com",
+    "password": "$2b$10$pCF/0JuXWFxIbA4JYl4geeGU3oUJr/XXi0ffjMUclEwbO3wKSru3a",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "village": "Manchar",
+    "preferredLanguage": "mr",
+    "farmSize": 5.5,
+    "primaryCrop": "Tomato",
+    "role": "farmer",
+    "_id": "1783247466044munqc",
+    "createdAt": "2026-07-05T10:31:06.044Z",
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE3ODMyNDc0NjYwNDRtdW5xYyIsImlhdCI6MTc4MzI0NzQ2NiwiZXhwIjoxNzgzODUyMjY2fQ.eRy_PfZYWBaEjVYXw2nqW76vdbDPc8MzTayrLs9rrZE"
+  }
+]
