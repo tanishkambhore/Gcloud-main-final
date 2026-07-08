@@ -22,5 +22,53 @@
     "advisory": "No irrigation required. Suspend water pump operations.",
     "_id": "1783434301150kiu1a",
     "createdAt": "2026-07-07T14:25:01.150Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "temp": 33,
+    "humidity": 63,
+    "windSpeed": 16,
+    "conditions": "Showers",
+    "advisory": "Can delay irrigation. High rain probability (75%) will naturally water crops.",
+    "_id": "1783484074711t36i0",
+    "createdAt": "2026-07-08T04:14:34.711Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "lat": 19.860161243046235,
+    "lon": 75.32415132234135,
+    "temp": 29,
+    "humidity": 61,
+    "windSpeed": 13,
+    "conditions": "Raining",
+    "advisory": "No irrigation required. Suspend water pump operations.",
+    "_id": "1783484386478lzujm",
+    "createdAt": "2026-07-08T04:19:46.478Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "temp": 28,
+    "humidity": 83,
+    "windSpeed": 8,
+    "conditions": "Sunny",
+    "advisory": "Can delay irrigation. High rain probability (75%) will naturally water crops.",
+    "_id": "1783485897776kqlxd",
+    "createdAt": "2026-07-08T04:44:57.776Z"
+  },
+  {
+    "userId": "178324662429990mmk",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "temp": 33,
+    "humidity": 71,
+    "windSpeed": 9,
+    "conditions": "Sunny",
+    "advisory": "Can delay irrigation. High rain probability (75%) will naturally water crops.",
+    "_id": "1783486016255nz1s7",
+    "createdAt": "2026-07-08T04:46:56.255Z"
   }
 ]
